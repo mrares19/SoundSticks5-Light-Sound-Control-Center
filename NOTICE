@@ -1,0 +1,33 @@
+SoundSticks5 Light & Sound Control Center (SoundStick 5 声光控制中心)
+Copyright (C) 2026 mrares19
+https://github.com/mrares19/SoundSticks5-Light-Sound-Control-Center
+
+---
+
+本作品包含来自下列开源项目的衍生内容（Derivative Work）：
+
+  soundsticks5-protocol
+  Copyright (C) neqq3 及贡献者
+  https://github.com/neqq3/soundsticks5-protocol
+  - 代码、脚本与工具：Apache License 2.0（见 LICENSE-CODE）
+  - 文档与研究文字：Creative Commons Attribution 4.0（见 LICENSE-DOCS）
+
+本仓库的 app/、run_app.py、console.py、tests/ 下的桌面端测试脚本、
+resources/、installer.nsi、*.spec、version_info.txt 以及 docs/TECHNICAL_DOCS.md
+为基于上述协议研究成果新增的实现，同样以 Apache License 2.0 发布。
+
+对上游内容的修改说明（Apache-2.0 §4(b) 要求）：
+  - requirements.txt 增加 PySide6 / qasync / soundcard 依赖；
+  - tools/__init__.py 新增，便于作为包导入；
+  - docs/ 增加 TECHNICAL_DOCS.md（整合后的技术文档）；
+  - 其余上游文件（tools/、docs/、results/、examples/、FACTS.md）内容未改动。
+
+第三方依赖（PySide6/Qt、bleak、numpy、Pillow、soundcard、qasync）各自遵循其
+原始许可证，详见各发行版内的 LICENSE 文件，本项目不再重复分发。
+
+---
+
+This product includes software developed as part of the
+soundsticks5-protocol project (https://github.com/neqq3/soundsticks5-protocol),
+licensed under the Apache License 2.0 (code) and CC BY 4.0 (documentation).
+Modifications and additions are listed above.

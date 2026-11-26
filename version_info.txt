@@ -1,0 +1,49 @@
+# UTF-8
+#
+# Windows Version Resource for SoundSticks 5 Desktop Controller
+#
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          '080404b0',
+          [
+            StringStruct('CompanyName', 'SoundSticks5 Community (unofficial)'),
+            StringStruct('FileDescription', 'SoundStick 5 声光控制中心'),
+            StringStruct('FileVersion', '1.0.0.0'),
+            StringStruct('InternalName', 'SoundStick 5 声光控制中心'),
+            StringStruct('LegalCopyright', 'Copyright (C) 2026 mrares19. Licensed under Apache-2.0.'),
+            StringStruct('OriginalFilename', 'SoundStick 5 声光控制中心.exe'),
+            StringStruct('ProductName', 'SoundStick 5 声光控制中心'),
+            StringStruct('ProductVersion', '1.0.0.0'),
+          ]
+        ),
+        StringTable(
+          '040904b0',
+          [
+            StringStruct('CompanyName', 'SoundSticks5 Community (unofficial)'),
+            StringStruct('FileDescription', 'SoundStick 5 声光控制中心'),
+            StringStruct('FileVersion', '1.0.0.0'),
+            StringStruct('InternalName', 'SoundStick 5 声光控制中心'),
+            StringStruct('LegalCopyright', 'Copyright (C) 2026 mrares19. Licensed under Apache-2.0.'),
+            StringStruct('OriginalFilename', 'SoundStick 5 声光控制中心.exe'),
+            StringStruct('ProductName', 'SoundStick 5 声光控制中心'),
+            StringStruct('ProductVersion', '1.0.0.0'),
+          ]
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct('Translation', [2052, 1200, 1033, 1200])])
+  ]
+)

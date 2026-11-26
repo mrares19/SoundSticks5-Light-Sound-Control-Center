@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.cfa
+*.btsnoop
+*.pcap
+*.pcapng
+*.apk
+*.bin
+*.img
+*.fw
+*.log
+captures/
+private/
+
+# ---- 构建产物 / 发行包（走 GitHub Releases，不进仓库）----
+build/
+dist/
+*.exe
+*.zip
+.idea/
+.vscode/
+
+# ---- 开发期调试截图 ----
+debug_*.png
+screen_capture_real.png
+

@@ -1,0 +1,9 @@
+# --- 协议工具 / 取色（源自上游 soundsticks5-protocol）---
+bleak>=1.0,<4
+Pillow>=10.0.0
+
+# --- 桌面应用（本仓库新增）---
+PySide6>=6.5.0
+qasync>=0.27.0
+soundcard>=0.4.6
+numpy>=1.24.0
