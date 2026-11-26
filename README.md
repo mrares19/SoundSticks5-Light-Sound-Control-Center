@@ -1,6 +1,6 @@
 # SoundSticks 5 声光控制中心
 
-> Harman Kardon SoundSticks 5（俗称「水晶 5」）的 Windows 桌面控制中心：灯效、7 段 EQ、硬件音量、媒体控制，以及跟 Wallpaper Engine / 桌面壁纸联动的环境光同步——全部收进一个窗口。
+> Harman Kardon SoundSticks 5（「哈曼卡顿水晶 5」）的 Windows 桌面控制中心：灯效、7 段 EQ、硬件音量、媒体控制，以及跟 Wallpaper Engine / 桌面壁纸联动的环境光同步——全部收进一个窗口。
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4.svg)](#系统要求)
