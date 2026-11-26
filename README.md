@@ -77,8 +77,8 @@
 
 | 文件 | 说明 |
 |---|---|
-| `SoundStick 5 声光控制中心_Setup_v1.0.0.exe` | 安装版，带开始菜单项与卸载程序（约 128 MB） |
-| `SoundStick 5 声光控制中心_v1.0.0_Portable.zip` | 绿色便携版，解压即用（约 207 MB） |
+| `SoundSticks5-Control-Center-Setup-v1.0.0.exe` | 安装版，带开始菜单项与卸载程序（约 128 MB） |
+| `SoundSticks5-Control-Center-Portable-v1.0.0.zip` | 绿色便携版，解压即用（约 207 MB） |
 
 > 程序未做代码签名，SmartScreen 可能提示「未知发布者」，选择「更多信息 → 仍要运行」即可。源码完全公开，可自行构建比对。
 
