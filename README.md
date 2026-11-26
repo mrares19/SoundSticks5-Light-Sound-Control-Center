@@ -18,9 +18,9 @@
 哈曼官方 App 能调灯、调 EQ，但它只能待在手机里，也不会跟着你电脑屏幕上的壁纸变色。这个程序补上这两块：
 
 - 把官方 App 里的**全部灯效能力**搬到 Windows 桌面，做成一个常驻托盘的原生 Qt 界面；
-- 监听你当前的壁纸（包括 **Wallpaper Engine 动态壁纸**），实时算出画面主色调，直接推给音箱灯效，让房间氛围跟着屏幕走。
+- 监听你当前的壁纸（ **Wallpaper Engine 动态壁纸**），实时算出画面主色调，直接推给音箱灯效，让房间氛围跟着屏幕走。
 
-底层用的是本项目作者（[@neqq3](https://github.com/neqq3)）逆向并公开的 BLE 私有控制协议，详见 [协议研究仓库](https://github.com/neqq3/soundsticks5-protocol) 与本仓库内的 [docs/TECHNICAL_DOCS.md](docs/TECHNICAL_DOCS.md)。
+底层用的是项目作者（[@neqq3](https://github.com/neqq3)）逆向并公开的 BLE 私有控制协议，详见 [协议研究仓库](https://github.com/neqq3/soundsticks5-protocol) 与本仓库内的 [docs/TECHNICAL_DOCS.md](docs/TECHNICAL_DOCS.md)。
 
 ## 功能特性
 
